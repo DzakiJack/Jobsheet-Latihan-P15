@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class Tugas1 {
+public class Internet07 {
 
     public static double hitungRata(double[] hasilUji, int jumlahGagal) {
         double total = 0;
